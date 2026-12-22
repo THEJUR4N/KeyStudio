@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.exe
+*.dll
+*.pyd
+*.pcap
+*.pcapng
+*.log
+*.wav
+*.zip
+*.db
+*.sqlite
+*.json
+!presets_initial.json
+audio_deps/
